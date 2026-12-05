@@ -1,3 +1,5 @@
+RESULATDOS EM ANDAMENTO...falta rodar os notebooks
+
 Conjunto de dados:Daily website visitors (time series regression)
 
 Fonte:kaggle:https://www.kaggle.com/datasets/bobnau/daily-website-visitors
